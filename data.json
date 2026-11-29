@@ -1,5 +1,5 @@
 {
-  "generiert": "2026-11-29T01:58:04+00:00",
+  "generiert": "2026-11-29T14:10:54+00:00",
   "saison": "2026/27",
   "faktor_bl": 1.1176470588,
   "trikot": {
@@ -7,7 +7,7 @@
     "startwert": 10.0,
     "wahrscheinlichkeit": 6.8,
     "modellwert": 0.0,
-    "platz": 8,
+    "platz": 9,
     "punkte": 16,
     "spiele": 12,
     "rueckstand": 12,
@@ -73,9 +73,9 @@
       {
         "name": "Wirtz",
         "tore": 2,
-        "vorlagen": 6,
-        "roh": 8,
-        "wert": 8.0,
+        "vorlagen": 7,
+        "roh": 9,
+        "wert": 9.0,
         "zaehlt": true
       },
       {
@@ -87,17 +87,17 @@
         "zaehlt": false
       },
       {
-        "name": "Gakpo",
-        "tore": 1,
-        "vorlagen": 3,
+        "name": "Szoboszlai",
+        "tore": 3,
+        "vorlagen": 1,
         "roh": 4,
         "wert": 4.0,
         "zaehlt": false
       }
     ],
-    "punkte": 15.0,
+    "punkte": 16.0,
     "lage": "vorne"
   },
-  "differenz": 6.0,
+  "differenz": 7.0,
   "vorlagen_stand": 9
 }
