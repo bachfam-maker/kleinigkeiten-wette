@@ -1,23 +1,23 @@
 {
-  "generiert": "2026-12-06T14:20:26+00:00",
+  "generiert": "2026-12-07T02:26:43+00:00",
   "saison": "2026/27",
   "faktor_bl": 1.1176470588,
   "trikot": {
     "verein": "Chelsea",
     "startwert": 10.0,
     "wahrscheinlichkeit": 6.5,
-    "modellwert": 0.4,
+    "modellwert": 0.6,
     "platz": 8,
     "punkte": 22,
     "spiele": 14,
-    "rueckstand": 8,
+    "rueckstand": 9,
     "spitzenreiter": "Arsenal"
   },
   "ligen": {
     "bl": {
       "spieltag": 12,
       "gesamt": 34,
-      "partien_verein": 11
+      "partien_verein": 12
     },
     "pl": {
       "spieltag": 14,
@@ -29,8 +29,8 @@
     "verein": "Borussia Dortmund",
     "stuermer": {
       "name": "Guirassy",
-      "tore": 3,
-      "wert": 3.4
+      "tore": 4,
+      "wert": 4.5
     },
     "scorer": [
       {
@@ -58,7 +58,7 @@
         "zaehlt": false
       }
     ],
-    "punkte": 10.1,
+    "punkte": 11.2,
     "lage": "hinten"
   },
   "hendrik": {
@@ -98,6 +98,6 @@
     "punkte": 17.0,
     "lage": "vorne"
   },
-  "differenz": 6.9,
+  "differenz": 5.8,
   "vorlagen_stand": 9
 }
