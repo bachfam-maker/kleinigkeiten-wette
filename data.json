@@ -1,26 +1,26 @@
 {
-  "generiert": "2026-12-12T10:58:38+00:00",
+  "generiert": "2026-12-12T20:40:54+00:00",
   "saison": "2026/27",
   "faktor_bl": 1.1176470588,
   "trikot": {
     "verein": "Chelsea",
     "startwert": 10.0,
-    "wahrscheinlichkeit": 6.5,
-    "modellwert": 0.6,
-    "platz": 8,
-    "punkte": 22,
-    "spiele": 14,
-    "rueckstand": 9,
+    "wahrscheinlichkeit": 6.3,
+    "modellwert": 0.5,
+    "platz": 7,
+    "punkte": 23,
+    "spiele": 15,
+    "rueckstand": 8,
     "spitzenreiter": "Arsenal"
   },
   "ligen": {
     "bl": {
       "spieltag": 13,
       "gesamt": 34,
-      "partien_verein": 12
+      "partien_verein": 13
     },
     "pl": {
-      "spieltag": 14,
+      "spieltag": 15,
       "gesamt": 38
     }
   },
@@ -29,24 +29,24 @@
     "verein": "Borussia Dortmund",
     "stuermer": {
       "name": "Guirassy",
-      "tore": 4,
-      "wert": 4.5
+      "tore": 5,
+      "wert": 5.6
     },
     "scorer": [
       {
         "name": "F. Nmecha",
-        "tore": 6,
+        "tore": 7,
         "vorlagen": 0,
-        "roh": 6,
-        "wert": 6.7,
+        "roh": 7,
+        "wert": 7.8,
         "zaehlt": true
       },
       {
         "name": "Fabio Silva",
-        "tore": 3,
+        "tore": 4,
         "vorlagen": 2,
-        "roh": 5,
-        "wert": 5.6,
+        "roh": 6,
+        "wert": 6.7,
         "zaehlt": false
       },
       {
@@ -58,7 +58,7 @@
         "zaehlt": false
       }
     ],
-    "punkte": 11.2,
+    "punkte": 13.4,
     "lage": "hinten"
   },
   "hendrik": {
@@ -98,6 +98,6 @@
     "punkte": 17.0,
     "lage": "vorne"
   },
-  "differenz": 5.8,
+  "differenz": 3.6,
   "vorlagen_stand": 9
 }
