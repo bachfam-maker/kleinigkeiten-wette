@@ -1,16 +1,16 @@
 {
-  "generiert": "2026-12-13T09:03:19+00:00",
+  "generiert": "2026-12-13T19:52:27+00:00",
   "saison": "2026/27",
   "faktor_bl": 1.1176470588,
   "trikot": {
     "verein": "Chelsea",
     "startwert": 10.0,
-    "wahrscheinlichkeit": 6.3,
-    "modellwert": 0.5,
+    "wahrscheinlichkeit": 6.2,
+    "modellwert": 0.3,
     "platz": 7,
     "punkte": 23,
     "spiele": 15,
-    "rueckstand": 8,
+    "rueckstand": 11,
     "spitzenreiter": "Arsenal"
   },
   "ligen": {
