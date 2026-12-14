@@ -1,5 +1,5 @@
 {
-  "generiert": "2026-12-13T19:52:27+00:00",
+  "generiert": "2026-12-14T09:16:38+00:00",
   "saison": "2026/27",
   "faktor_bl": 1.1176470588,
   "trikot": {
@@ -52,9 +52,9 @@
       {
         "name": "M. Beier",
         "tore": 2,
-        "vorlagen": 3,
-        "roh": 5,
-        "wert": 5.6,
+        "vorlagen": 4,
+        "roh": 6,
+        "wert": 6.7,
         "zaehlt": false
       }
     ],
@@ -99,5 +99,5 @@
     "lage": "vorne"
   },
   "differenz": 3.6,
-  "vorlagen_stand": 9
+  "vorlagen_stand": 13
 }
