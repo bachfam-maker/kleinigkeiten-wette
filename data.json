@@ -1,5 +1,5 @@
 {
-  "generiert": "2026-12-18T11:14:52+00:00",
+  "generiert": "2026-12-19T00:21:03+00:00",
   "saison": "2026/27",
   "faktor_bl": 1.1176470588,
   "trikot": {
@@ -15,7 +15,7 @@
   },
   "ligen": {
     "bl": {
-      "spieltag": 13,
+      "spieltag": 14,
       "gesamt": 34,
       "partien_verein": 13
     },
