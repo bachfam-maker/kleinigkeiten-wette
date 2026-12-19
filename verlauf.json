@@ -59,6 +59,10 @@
     {
       "spieltag": 15,
       "wert": 6.2
+    },
+    {
+      "spieltag": 16,
+      "wert": 5.9
     }
   ],
   "duell": [
@@ -884,9 +888,9 @@
     {
       "datum": "2026-12-19",
       "marvin": 13.4,
-      "hendrik": 17.0,
+      "hendrik": 18.0,
       "bl": 14,
-      "pl": 15
+      "pl": 16
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
-  "generiert": "2026-12-19T10:42:52+00:00",
+  "generiert": "2026-12-19T23:49:40+00:00",
   "saison": "2026/27",
   "faktor_bl": 1.1176470588,
   "trikot": {
     "verein": "Chelsea",
     "startwert": 10.0,
-    "wahrscheinlichkeit": 6.2,
-    "modellwert": 0.3,
-    "platz": 8,
+    "wahrscheinlichkeit": 5.9,
+    "modellwert": 0.2,
+    "platz": 9,
     "punkte": 23,
     "spiele": 15,
     "rueckstand": 11,
@@ -17,10 +17,10 @@
     "bl": {
       "spieltag": 14,
       "gesamt": 34,
-      "partien_verein": 13
+      "partien_verein": 14
     },
     "pl": {
-      "spieltag": 15,
+      "spieltag": 16,
       "gesamt": 38
     }
   },
@@ -73,31 +73,31 @@
       {
         "name": "Wirtz",
         "tore": 3,
-        "vorlagen": 7,
-        "roh": 10,
-        "wert": 10.0,
+        "vorlagen": 8,
+        "roh": 11,
+        "wert": 11.0,
         "zaehlt": true
       },
       {
-        "name": "Munoz",
+        "name": "Gakpo",
         "tore": 3,
-        "vorlagen": 2,
-        "roh": 5,
-        "wert": 5.0,
+        "vorlagen": 3,
+        "roh": 6,
+        "wert": 6.0,
         "zaehlt": false
       },
       {
         "name": "Barcola",
         "tore": 1,
-        "vorlagen": 4,
-        "roh": 5,
-        "wert": 5.0,
+        "vorlagen": 5,
+        "roh": 6,
+        "wert": 6.0,
         "zaehlt": false
       }
     ],
-    "punkte": 17.0,
+    "punkte": 18.0,
     "lage": "vorne"
   },
-  "differenz": 3.6,
+  "differenz": 4.6,
   "vorlagen_stand": 13
 }
