@@ -1,15 +1,15 @@
 {
-  "generiert": "2026-12-30T12:46:33+00:00",
+  "generiert": "2026-12-31T01:38:44+00:00",
   "saison": "2026/27",
   "faktor_bl": 1.1176470588,
   "trikot": {
     "verein": "Chelsea",
     "startwert": 10.0,
     "wahrscheinlichkeit": 5.3,
-    "modellwert": 0.1,
-    "platz": 8,
-    "punkte": 26,
-    "spiele": 17,
+    "modellwert": 0.2,
+    "platz": 7,
+    "punkte": 29,
+    "spiele": 18,
     "rueckstand": 12,
     "spitzenreiter": "Arsenal"
   },
@@ -72,11 +72,19 @@
     "scorer": [
       {
         "name": "Wirtz",
-        "tore": 3,
-        "vorlagen": 8,
-        "roh": 11,
-        "wert": 11.0,
+        "tore": 4,
+        "vorlagen": 10,
+        "roh": 14,
+        "wert": 14.0,
         "zaehlt": true
+      },
+      {
+        "name": "Szoboszlai",
+        "tore": 3,
+        "vorlagen": 4,
+        "roh": 7,
+        "wert": 7.0,
+        "zaehlt": false
       },
       {
         "name": "Gakpo",
@@ -85,19 +93,11 @@
         "roh": 6,
         "wert": 6.0,
         "zaehlt": false
-      },
-      {
-        "name": "Barcola",
-        "tore": 1,
-        "vorlagen": 5,
-        "roh": 6,
-        "wert": 6.0,
-        "zaehlt": false
       }
     ],
-    "punkte": 18.0,
+    "punkte": 21.0,
     "lage": "vorne"
   },
-  "differenz": 4.6,
+  "differenz": 7.6,
   "vorlagen_stand": 13
 }
