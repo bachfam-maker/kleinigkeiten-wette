@@ -1,11 +1,11 @@
 {
-  "generiert": "2027-01-01T13:35:56+00:00",
+  "generiert": "2027-01-02T01:55:49+00:00",
   "saison": "2026/27",
   "faktor_bl": 1.1176470588,
   "trikot": {
     "verein": "Chelsea",
     "startwert": 10.0,
-    "wahrscheinlichkeit": 5.3,
+    "wahrscheinlichkeit": 5.1,
     "modellwert": 0.2,
     "platz": 7,
     "punkte": 29,
@@ -20,7 +20,7 @@
       "partien_verein": 14
     },
     "pl": {
-      "spieltag": 18,
+      "spieltag": 19,
       "gesamt": 38
     }
   },
